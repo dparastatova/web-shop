@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Web_Shop</title>
+  <link rel="icon" href="logo.png">
+  <style>
+    :root { --dark:#1b2a41; --blue:#0a7fc2; --orange:#ff6b35; }
+    * { box-sizing:border-box; margin:0; padding:0; }
+    body { font-family:system-ui,sans-serif; color:var(--dark); background:#f6f8fb; }
+    header { display:flex; justify-content:space-between; align-items:center; gap:16px; padding:12px 24px; background:#fff; }
+    .brand { display:flex; align-items:center; gap:10px; font-size:24px; font-weight:700; }
+    .brand img { height:64px; }
+    .hero { text-align:center; padding:64px 16px; }
+    .hero p { margin:12px 0 24px; }
+    button { background:var(--orange); color:#fff; border:0; border-radius:8px; padding:12px 20px; font-size:16px; cursor:pointer; }
+    .products { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:16px; max-width:960px; margin:0 auto; padding:0 16px 48px; }
+    .card { background:#fff; border-radius:12px; padding:20px; text-align:center; }
+    .card div { height:140px; background:#e8eef6; border-radius:8px; margin-bottom:12px; }
+    .card p { margin:8px 0 12px; color:var(--blue); font-weight:700; }
+    footer { text-align:center; padding:24px; background:var(--dark); color:#fff; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand"><img src="logo.png" alt="Web_Shop"></div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h1>Ласкаво просимо до Web_Shop</h1>
+      <p>Тут буде короткий опис магазину.</p>
+    </section>
+
+    <section class="products">
+      <article class="card"><div></div><h3>Товар 1</h3><p>100 грн</p><button>Купити</button></article>
+      <article class="card"><div></div><h3>Товар 2</h3><p>200 грн</p><button>Купити</button></article>
+      <article class="card"><div></div><h3>Товар 3</h3><p>300 грн</p><button>Купити</button></article>
+    </section>
+  </main>
+
+  <footer>© 2026 Web_Shop</footer>
+
+  <!-- Чат-віджет Voiptime -->
+  <script src="widget.js"></script>
+</body>
+</html>
